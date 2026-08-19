@@ -1,0 +1,43 @@
+{
+  "contratos": 30000,
+  "inadimplencia_global": 0.2212,
+  "variaveis_candidatas": 23,
+  "variaveis_selecionadas": [
+    "meses_em_atraso_6m",
+    "atraso_atual",
+    "PAY_3",
+    "PAY_5",
+    "tendencia_atraso",
+    "LIMIT_BAL",
+    "razao_pagamento_atual",
+    "razao_pagamento_media_6m",
+    "utilizacao_media_6m",
+    "meses_pagamento_minimo",
+    "tendencia_saldo",
+    "utilizacao_atual",
+    "escolaridade"
+  ],
+  "variaveis_vedadas": [
+    "SEX",
+    "MARRIAGE"
+  ],
+  "ks_treino": 0.4117,
+  "ks_teste": 0.4,
+  "gini_teste": 0.5177,
+  "auc_teste": 0.7589,
+  "psi_treino_teste": 0.0014,
+  "monotonicidade_por_faixa": true,
+  "criterio_corte": "maior aprovação com inadimplência <= 12%",
+  "corte": 534,
+  "taxa_aprovacao": 0.644,
+  "inadimplencia_aprovados": 0.1192,
+  "reducao_inadimplencia_vs_sem_politica": 0.461,
+  "grupos_com_impacto_adverso": 0,
+  "figuras": {
+    "ks": "reports/figuras/ks.png",
+    "faixas": "reports/figuras/inadimplencia_faixa.png",
+    "corte": "reports/figuras/curva_corte.png",
+    "psi": "reports/figuras/psi.png",
+    "iv": "reports/figuras/iv.png"
+  }
+}
